@@ -69,30 +69,56 @@ These skills govern agent behavior, planning, debugging, and software engineerin
 
 Ces compétences guident l'agent IA pas à pas à travers les différentes phases d'un cycle de développement logiciel moderne et robuste :
 
-1. **Exploration & Cadrage (Discovery)**
-   - **[`using-superpowers`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/using-superpowers/SKILL.md)** : Établit la base de communication avec l'utilisateur et assure que l'agent recherche et applique les bons "skills" avant de poser des questions ou de proposer du code.
-   - **[`brainstorming`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/brainstorming/SKILL.md)** : Permet d'explorer l'espace d'une solution de façon créative et collaborative avec l'utilisateur afin de définir les contraintes, architectures et exigences fonctionnelles avant toute modification de fichier.
+1. **Exploration & Cadrage / Discovery**
+   - **[`using-superpowers`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/using-superpowers/SKILL.md)**:
+     - **EN**: Initializes agent interactions, forcing the search and execution of available skills *before* responding to queries or formulating solutions.
+     - **FR** : Initialise la communication de l'agent en forçant la recherche et l'application des compétences existantes *avant* toute réponse ou proposition technique.
+   - **[`brainstorming`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/brainstorming/SKILL.md)**:
+     - **EN**: Explores solution design, architectural requirements, and constraints in a collaborative dialogue *before* code modifications.
+     - **FR** : Explore l'architecture, la conception et les contraintes via un dialogue interactif et collaboratif *avant* d'éditer le moindre fichier.
 
-2. **Planification & Isolation (Planning)**
-   - **[`writing-plans`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/writing-plans/SKILL.md)** : Structure l'analyse sous forme d'un plan d'implémentation technique détaillé contenant des objectifs clairs, des étapes vérifiables et des points de contrôle pour approbation utilisateur.
-   - **[`using-git-worktrees`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/using-git-worktrees/SKILL.md)** : Assure la création d'environnements de travail Git isolés (worktrees) pour travailler sur plusieurs fonctionnalités en parallèle sans polluer la branche principale.
+2. **Planification & Isolation / Planning**
+   - **[`writing-plans`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/writing-plans/SKILL.md)**:
+     - **EN**: Generates detailed implementation specifications, milestones, and testing checkpoints for approval before initiating any changes.
+     - **FR** : Rédige des plans techniques d'implémentation contenant des objectifs clairs, des étapes détaillées et des vérifications pour validation.
+   - **[`using-git-worktrees`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/using-git-worktrees/SKILL.md)**:
+     - **EN**: Automatically isolates feature development branches using native Git worktrees, ensuring a clean workspace layout.
+     - **FR** : Isole le travail de développement dans des espaces de travail Git distincts (worktrees) pour travailler en parallèle sans perturber le projet principal.
 
-3. **Exécution & Parallélisation (Execution)**
-   - **[`executing-plans`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/executing-plans/SKILL.md)** : Fournit un cadre pour l'exécution méthodique du plan d'implémentation approuvé, avec gestion des erreurs et des réajustements en cours de route.
-   - **[`dispatching-parallel-agents`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/dispatching-parallel-agents/SKILL.md)** : Permet d'accélérer l'exécution en déléguant des tâches indépendantes et sans dépendances séquentielles à d'autres sous-agents exécutés en parallèle.
-   - **[`subagent-driven-development`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/subagent-driven-development/SKILL.md)** : Coordonne les tâches complexes (comme les interactions avec un navigateur ou les scripts terminaux complexes) confiées aux agents secondaires.
+3. **Exécution & Parallélisation / Execution**
+   - **[`executing-plans`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/executing-plans/SKILL.md)**:
+     - **EN**: Orchestrates step-by-step plan execution, tracking completed tasks and handling deviations with user checkpoints.
+     - **FR** : Gère l'avancement pas-à-pas des tâches planifiées, le suivi de progression et les points d'étape avec l'utilisateur.
+   - **[`dispatching-parallel-agents`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/dispatching-parallel-agents/SKILL.md)**:
+     - **EN**: Speeds up execution by delegating independent, non-sequential tasks to separate parallel subagents with clean context boundaries.
+     - **FR** : Accélère les projets complexes en déléguant des tâches indépendantes à des sous-agents exécutés en parallèle avec un contexte épuré.
+   - **[`subagent-driven-development`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/subagent-driven-development/SKILL.md)**:
+     - **EN**: Handles coordination of terminal operations and browser interactions via specialized subagents, keeping the main agent context light.
+     - **FR** : Supervise les actions spécialisées (exécution de scripts, navigation web) déléguées aux sous-agents pour optimiser la mémoire de l'agent principal.
 
-4. **Implémentation & Tests (Coding & Testing)**
-   - **[`test-driven-development`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/test-driven-development/SKILL.md)** : Impose d'écrire des tests unitaires/d'intégration *avant* le code de production (cycle rouge-vert-refactoriser), garantissant un code robuste et sans régression.
-   - **[`systematic-debugging`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/systematic-debugging/SKILL.md)** : Approche scientifique pour reproduire les bugs, analyser la pile d'exécution, identifier les causes profondes et appliquer des correctifs sûrs.
+4. **Implémentation & Tests / Coding & Testing**
+   - **[`test-driven-development`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/test-driven-development/SKILL.md)**:
+     - **EN**: Enforces the Red-Green-Refactor development cycle. No production code is written without a preceding failing test.
+     - **FR** : Applique rigoureusement la méthodologie TDD (écrire un test qui échoue, le faire passer au vert avec le code minimal, puis refactoriser).
+   - **[`systematic-debugging`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/systematic-debugging/SKILL.md)**:
+     - **EN**: Replaces guess-work with a scientific debugging workflow: reproduce, isolate root cause, test, fix, and verify.
+     - **FR** : Débogue scientifiquement en reproduisant l'erreur, en isolant sa cause exacte, en créant un test de régression puis en validant le correctif.
 
-5. **Revue de Code & Validation (Review)**
-   - **[`requesting-code-review`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/requesting-code-review/SKILL.md)** : Prépare le code et structure la demande de revue avec des diffs clairs et explicatifs.
-   - **[`receiving-code-review`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/receiving-code-review/SKILL.md)** : Gère le retour de revue avec rigueur technique et évite l'accord de façade ("blind compliance"), validant soigneusement chaque suggestion.
-   - **[`writing-skills`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/writing-skills/SKILL.md)** : Un cadre pour pérenniser les apprentissages en créant et documentant de nouvelles compétences de manière testable.
+5. **Revue de Code & Validation / Review**
+   - **[`requesting-code-review`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/requesting-code-review/SKILL.md)**:
+     - **EN**: Prepares feature files and formats clean diffs to present the changes professionally to the user or reviewer.
+     - **FR** : Regroupe les modifications et génère des diffs clairs et commentés pour présenter les changements aux relecteurs.
+   - **[`receiving-code-review`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/receiving-code-review/SKILL.md)**:
+     - **EN**: Validates and implements reviewer feedback. Avoids superficial agreement, checking every suggestion for technical correctness.
+     - **FR** : Analyse et intègre les retours de revue avec rigueur technique, en testant les suggestions pour éviter toute régression ou faux accord.
+   - **[`writing-skills`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/writing-skills/SKILL.md)**:
+     - **EN**: Adapts TDD to documentation, writing pressure scenarios to catch failures before finalizing the new skill.
+     - **FR** : Utilise le TDD pour la documentation : teste le comportement de l'agent sans le skill, écrit le skill pour corriger les failles, et vérifie.
 
-6. **Livraison (Delivery)**
-   - **[`finishing-a-development-branch`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/finishing-a-development-branch/SKILL.md)** : Clôture proprement le cycle en guidant la fusion de branches, la préparation finale de Pull Request, et le nettoyage de l'espace de travail.
+6. **Livraison / Delivery**
+   - **[`finishing-a-development-branch`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/finishing-a-development-branch/SKILL.md)**:
+     - **EN**: Safely merges branches, cleans up local workspace temporary files, and prepares final PR integrations.
+     - **FR** : Clôture proprement le développement d'une fonctionnalité en nettoyant l'espace de travail et en préparant l'intégration finale.
 
 ---
 
