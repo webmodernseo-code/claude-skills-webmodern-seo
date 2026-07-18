@@ -65,6 +65,35 @@ These skills govern agent behavior, planning, debugging, and software engineerin
 | [`writing-plans`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/writing-plans/SKILL.md) | Writing technical specifications, milestone definitions, and implementation plans |
 | [`writing-skills`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/writing-skills/SKILL.md) | Writing, updating, and verifying custom skills using TDD |
 
+#### 🔄 The Software Engineering Lifecycle / Le cycle de développement logiciel :
+
+Ces compétences guident l'agent IA pas à pas à travers les différentes phases d'un cycle de développement logiciel moderne et robuste :
+
+1. **Exploration & Cadrage (Discovery)**
+   - **[`using-superpowers`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/using-superpowers/SKILL.md)** : Établit la base de communication avec l'utilisateur et assure que l'agent recherche et applique les bons "skills" avant de poser des questions ou de proposer du code.
+   - **[`brainstorming`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/brainstorming/SKILL.md)** : Permet d'explorer l'espace d'une solution de façon créative et collaborative avec l'utilisateur afin de définir les contraintes, architectures et exigences fonctionnelles avant toute modification de fichier.
+
+2. **Planification & Isolation (Planning)**
+   - **[`writing-plans`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/writing-plans/SKILL.md)** : Structure l'analyse sous forme d'un plan d'implémentation technique détaillé contenant des objectifs clairs, des étapes vérifiables et des points de contrôle pour approbation utilisateur.
+   - **[`using-git-worktrees`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/using-git-worktrees/SKILL.md)** : Assure la création d'environnements de travail Git isolés (worktrees) pour travailler sur plusieurs fonctionnalités en parallèle sans polluer la branche principale.
+
+3. **Exécution & Parallélisation (Execution)**
+   - **[`executing-plans`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/executing-plans/SKILL.md)** : Fournit un cadre pour l'exécution méthodique du plan d'implémentation approuvé, avec gestion des erreurs et des réajustements en cours de route.
+   - **[`dispatching-parallel-agents`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/dispatching-parallel-agents/SKILL.md)** : Permet d'accélérer l'exécution en déléguant des tâches indépendantes et sans dépendances séquentielles à d'autres sous-agents exécutés en parallèle.
+   - **[`subagent-driven-development`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/subagent-driven-development/SKILL.md)** : Coordonne les tâches complexes (comme les interactions avec un navigateur ou les scripts terminaux complexes) confiées aux agents secondaires.
+
+4. **Implémentation & Tests (Coding & Testing)**
+   - **[`test-driven-development`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/test-driven-development/SKILL.md)** : Impose d'écrire des tests unitaires/d'intégration *avant* le code de production (cycle rouge-vert-refactoriser), garantissant un code robuste et sans régression.
+   - **[`systematic-debugging`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/systematic-debugging/SKILL.md)** : Approche scientifique pour reproduire les bugs, analyser la pile d'exécution, identifier les causes profondes et appliquer des correctifs sûrs.
+
+5. **Revue de Code & Validation (Review)**
+   - **[`requesting-code-review`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/requesting-code-review/SKILL.md)** : Prépare le code et structure la demande de revue avec des diffs clairs et explicatifs.
+   - **[`receiving-code-review`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/receiving-code-review/SKILL.md)** : Gère le retour de revue avec rigueur technique et évite l'accord de façade ("blind compliance"), validant soigneusement chaque suggestion.
+   - **[`writing-skills`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/writing-skills/SKILL.md)** : Un cadre pour pérenniser les apprentissages en créant et documentant de nouvelles compétences de manière testable.
+
+6. **Livraison (Delivery)**
+   - **[`finishing-a-development-branch`](file:///c:/Users/monep/OneDrive/Desktop/Tous%20mes%20dossiers/PROJET%20WEB/Claude%20skills%20webmodernseo/finishing-a-development-branch/SKILL.md)** : Clôture proprement le cycle en guidant la fusion de branches, la préparation finale de Pull Request, et le nettoyage de l'espace de travail.
+
 ---
 
 ### 2. SEO Suite (23 Skills & 18 Subagents)
